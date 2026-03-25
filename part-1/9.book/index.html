@@ -1,0 +1,2194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Reader - Збери свою колекцію</title>
+    <meta name="title" content="Booken - Get Your New Book Collections" />
+    <meta
+      name="description"
+      content="This is a Book eCommerce html template made by James Wilde"
+    />
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Work+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preload" as="image" href="./assets/images/hero-banner.jpg" />
+    <link rel="preload" as="image" href="./assets/images/hero-bg.jpg" />
+  </head>
+
+  <body>
+    <body id="top">
+      <header class="header" data-header>
+        <div class="header-top">
+          <div class="container">
+            <a href="#" class="logo">
+              <img
+                src="./assets/images/logo.svg"
+                width="138"
+                height="28"
+                alt="booken home"
+              />
+            </a>
+
+            <div class="input-wrapper">
+              <input
+                type="search"
+                name="search"
+                placeholder="Шукайте в магазині"
+                class="input-field"
+              />
+
+              <button class="btn btn-primary">Пошук</button>
+            </div>
+
+            <div class="header-action">
+              <button class="header-action-btn" aria-label="cart" title="Cart">
+                <span class="span">0</span>
+
+                <ion-icon
+                  name="bag-handle-outline"
+                  aria-hidden="true"
+                ></ion-icon>
+              </button>
+
+              <button
+                class="nav-open-btn"
+                aria-label="open menu"
+                title="Open Menu"
+                data-nav-toggler
+              >
+                <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+              </button>
+
+              <button class="header-action-btn" aria-label="user" title="User">
+                <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-bottom" data-navbar>
+          <div class="container">
+            <nav class="navbar">
+              <button
+                class="nav-close-btn"
+                data-nav-toggler
+                aria-label="clsoe menu"
+                title="Clsoe Menu"
+              >
+                <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+              </button>
+
+              <div class="navbar-top">
+                <input
+                  type="search"
+                  name="search"
+                  placeholder="Search our store"
+                  class="input-field"
+                />
+
+                <button class="search-btn" aria-label="Search">
+                  <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+                </button>
+              </div>
+
+              <ul class="navbar-list">
+                <li>
+                  <a href="#home" class="navbar-link">Головна</a>
+                </li>
+                <li>
+                  <a href="#shop" class="navbar-link">Магазин</a>
+                </li>
+                <li>
+                  <a href="#proposal" class="navbar-link">Пропозиції</a>
+                </li>
+                <li>
+                  <a href="#popular" class="navbar-link">Популярне</a>
+                </li>
+                <li>
+                  <a href="#blog" class="navbar-link">Блог</a>
+                </li>
+              </ul>
+            </nav>
+
+            <a href="tel:+0123456789" class="header-contact-link">
+              <ion-icon name="headset-outline" aria-hidden="true"></ion-icon>
+
+              <span class="span">(+38093)-234-56-89</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="overlay" data-overlay data-navbar-toggler></div>
+      </header>
+
+      <main>
+        <article>
+          <section
+            class="section hero has-bg-image"
+            aria-label="home"
+            id="home"
+            style="
+              background-image: url(&quot;./assets/images/hero-bg.jpg&quot;);
+            "
+          >
+            <div class="container">
+              <div class="hero-content">
+                <h1 class="h1 hero-title has-after">
+                  Отримай Свою Нову <br />
+                  Книжну Коллекцію
+                </h1>
+
+                <p class="hero-text">
+                  В нашому магазині Ви зможете знайти книги на самі
+                  найрізноманітніші тематики, від фентезі до саморозвитку, від
+                  наукової фантастики до романів
+                </p>
+
+                <div class="btn-wrapper">
+                  <a href="#" class="btn">
+                    <span class="span">Більше тут</span>
+
+                    <ion-icon name="cart" aria-hidden="true"></ion-icon>
+                  </a>
+
+                  <button class="play-btn" aria-label="play video">
+                    <ion-icon name="play-outline" aria-hidden="true"></ion-icon>
+                  </button>
+                </div>
+              </div>
+
+              <figure class="hero-banner">
+                <img
+                  src="./assets/images/hero-banner.jpg"
+                  width="475"
+                  height="600"
+                  alt="hero banner"
+                  class="w-100"
+                />
+              </figure>
+            </div>
+          </section>
+
+          <section class="section feature" aria-label="feature">
+            <div class="container">
+              <div class="grid-list">
+                <li>
+                  <div class="feature-card">
+                    <div class="card-icon">
+                      <img
+                        src="./assets/images/feature-1.png"
+                        width="100"
+                        height="100"
+                        loading="lazy"
+                        alt="feature icon"
+                        class="w-100"
+                      />
+                    </div>
+
+                    <div>
+                      <h3 class="h3 card-title">Доставка</h3>
+                      <p class="card-text">Безкоштовно від 1000₴</p>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="feature-card">
+                    <div class="card-icon">
+                      <img
+                        src="./assets/images/feature-2.png"
+                        width="100"
+                        height="100"
+                        loading="lazy"
+                        alt="feature icon"
+                        class="w-100"
+                      />
+                    </div>
+
+                    <div>
+                      <h3 class="h3 card-title">Безпечна оплата</h3>
+                      <p class="card-text">100% Безпечна оплата</p>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="feature-card">
+                    <div class="card-icon">
+                      <img
+                        src="./assets/images/feature-3.png"
+                        width="100"
+                        height="100"
+                        loading="lazy"
+                        alt="feature icon"
+                        class="w-100"
+                      />
+                    </div>
+
+                    <div>
+                      <h3 class="h3 card-title">Кращі ціни</h3>
+                      <p class="card-text">Гарантована найнижча ціна</p>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="feature-card">
+                    <div class="card-icon">
+                      <img
+                        src="./assets/images/feature-4.png"
+                        width="100"
+                        height="100"
+                        loading="lazy"
+                        alt="feature icon"
+                        class="w-100"
+                      />
+                    </div>
+
+                    <div>
+                      <h3 class="h3 card-title">Легкі повернення</h3>
+                      <p class="card-text">Протягом 30 днів</p>
+                    </div>
+                  </div>
+                </li>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="section featured"
+            id="shop"
+            aria-label="featured collection"
+          >
+            <div class="container">
+              <h2 class="h2 section-title">Наші колекції</h2>
+
+              <p class="section-text">
+                Ознайомтесь з колекціями книжок, що зараз є в наявності
+              </p>
+
+              <ul class="grid-list">
+                <li>
+                  <div class="product-card">
+                    <span class="card-badge">New</span>
+
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-1.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Black Night"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Black Night</a>
+                      </h3>
+
+                      <data class="card-price" value="580">₴580.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-2.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="About The First Night"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">About The First Night</a>
+                      </h3>
+
+                      <data class="card-price" value="719">₴719.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-3.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Open The Sky"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Open The Sky</a>
+                      </h3>
+
+                      <data class="card-price" value="980">₴980.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-4.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Book Hard Cover"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Book Hard Cover</a>
+                      </h3>
+
+                      <data class="card-price" value="345">₴345.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-5.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="The Big Book Of Science"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title"
+                          >The Big Book Of Science</a
+                        >
+                      </h3>
+
+                      <data class="card-price" value="600">₴600.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-6.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="By The Air"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">By The Air</a>
+                      </h3>
+
+                      <data class="card-price" value="489">₴489.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-7.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Murdering Last Year"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Murdering Last Year</a>
+                      </h3>
+
+                      <data class="card-price" value="534">₴534.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li>
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-8.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Stay Healthy"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Stay Healthy</a>
+                      </h3>
+
+                      <data class="card-price" value="467">₴467.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section
+            class="section offer has-bg-image"
+            aria-label="special offer"
+            id="proposal"
+            style="
+              background-image: url(&quot;./assets/images/section-bg.jpg&quot;);
+            "
+          >
+            <div class="container">
+              <p class="section-subtitle">Спеціальні пропозиції</p>
+
+              <h2 class="h2 section-title">
+                Всі книги прямо зараз зі знижкою 40%! Не пропусти розпродаж
+              </h2>
+
+              <p class="section-text">
+                Вам не потрібно навіть реєструватися на нашому сайті, просто
+                заходьте та купуйте книги, що Вам сподобалися за великою знижкою
+                ;)
+              </p>
+
+              <ul class="countdown-list">
+                <li>
+                  <p class="countdown-time">15</p>
+                  <p class="countdown-label">Днів</p>
+                </li>
+
+                <li>
+                  <p class="countdown-time">21</p>
+                  <p class="countdown-label">Годин</p>
+                </li>
+
+                <li>
+                  <p class="countdown-time">18</p>
+                  <p class="countdown-label">Хвилин</p>
+                </li>
+
+                <li>
+                  <p class="countdown-time">14</p>
+                  <p class="countdown-label">Секунд</p>
+                </li>
+              </ul>
+
+              <a href="#" class="btn">Більше</a>
+            </div>
+          </section>
+
+          <section
+            class="section popular"
+            id="popular"
+            aria-label="popular collection"
+          >
+            <div class="container">
+              <h2 class="h2 section-title">Популярні колекції</h2>
+
+              <p class="section-text">
+                Найпопулярніші книги за статистикою останнього часу
+              </p>
+
+              <ul class="filter-list">
+                <li>
+                  <button class="filter-btn" data-filter-btn="all">Всі</button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="fantasy">
+                    Фентезі
+                  </button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="fantastic">
+                    Фантастика
+                  </button>
+                </li>
+
+                <li>
+                  <button class="filter-btn" data-filter-btn="drama">
+                    Драма
+                  </button>
+                </li>
+              </ul>
+
+              <ul class="product-list has-scrollbar">
+                <li class="scrollbar-item" data-filter="drama">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-9.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Self Care"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Self Care</a>
+                      </h3>
+
+                      <data class="card-price" value="234">₴234.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="fantastic">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-10.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Welcome to Space"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Welcome to Space</a>
+                      </h3>
+
+                      <data class="card-price" value="550">₴550.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="drama">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-11.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Monsoon"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Monsoon</a>
+                      </h3>
+
+                      <data class="card-price" value="423">₴423.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="fantasy">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-12.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Every Thing You Ever"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Every Thing You Ever</a>
+                      </h3>
+
+                      <data class="card-price" value="557">₴557.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="fantastic">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-13.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Graphic Design School"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Graphic Design School</a>
+                      </h3>
+
+                      <data class="card-price" value="500">₴500.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="drama">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-14.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Food Poison"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Food Poison</a>
+                      </h3>
+
+                      <data class="card-price" value="376">₴376.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="fantasy">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-15.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="Design"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Design</a>
+                      </h3>
+
+                      <data class="card-price">Free</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item" data-filter="fantastic">
+                  <div class="product-card">
+                    <div
+                      class="card-banner img-holder"
+                      style="--width: 384; --height: 480"
+                    >
+                      <img
+                        src="./assets/images/book-16.png"
+                        width="384"
+                        height="480"
+                        loading="lazy"
+                        alt="World News"
+                        class="img-cover"
+                      />
+
+                      <div class="card-action">
+                        <button
+                          class="action-btn"
+                          aria-label="quick view"
+                          title="Quick View"
+                        >
+                          <ion-icon
+                            name="eye-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to wishlist"
+                          title="Add to Wishlist"
+                        >
+                          <ion-icon
+                            name="heart-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="compare"
+                          title="Compare"
+                        >
+                          <ion-icon
+                            name="repeat-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+
+                        <button
+                          class="action-btn"
+                          aria-label="add to cart"
+                          title="Add to Cart"
+                        >
+                          <ion-icon
+                            name="bag-handle-outline"
+                            aria-hidden="true"
+                          ></ion-icon>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">World News</a>
+                      </h3>
+
+                      <data class="card-price" value="320">₴320.00</data>
+
+                      <div class="rating-wrapper">
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                        <ion-icon
+                          name="star-outline"
+                          aria-hidden="true"
+                        ></ion-icon>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="section blog" id="blog" aria-label="blog">
+            <div class="container">
+              <h2 class="h2 section-title">Останні статті</h2>
+
+              <p class="section-text">
+                Приєднуйтесь до нашого блогу і читайте цікаві статті книжного
+                клубу
+              </p>
+
+              <ul class="has-scrollbar">
+                <li class="scrollbar-item">
+                  <div class="blog-card">
+                    <figure
+                      class="card-banner img-holder"
+                      style="--width: 600; --height: 400"
+                    >
+                      <img
+                        src="./assets/images/blog-1.jpg"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        alt="Significant reading has info"
+                        class="img-cover"
+                      />
+                    </figure>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">
+                          В Україні 4 грудня стартує "Національний тиждень
+                          читання".
+                        </a>
+                      </h3>
+
+                      <ul class="card-meta-list">
+                        <li class="meta-item">
+                          <time class="meta-link" datetime="2022-03-04">
+                            04 March, 2023
+                          </time>
+                        </li>
+
+                        <li class="meta-item">
+                          <a href="#" class="meta-link">11 коментарів</a>
+                        </li>
+                      </ul>
+
+                      <p class="card-text">
+                        "Щорічна Всеукраїнська акція «Національний тиждень
+                        читання», яку організує Український інститут книги,
+                        розпочнеться 4 грудня.
+                      </p>
+
+                      <a href="#" class="btn card-btn">Більше...</a>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item">
+                  <div class="blog-card">
+                    <figure
+                      class="card-banner img-holder"
+                      style="--width: 600; --height: 400"
+                    >
+                      <img
+                        src="./assets/images/blog-2.jpg"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        alt="Activities Book International"
+                        class="img-cover"
+                      />
+                    </figure>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">
+                          Майже сто років самотності в романі Павла Белянського
+                        </a>
+                      </h3>
+
+                      <ul class="card-meta-list">
+                        <li class="meta-item">
+                          <time class="meta-link" datetime="2022-03-04">
+                            04 April, 2023
+                          </time>
+                        </li>
+
+                        <li class="meta-item">
+                          <a href="#" class="meta-link">1 коментар</a>
+                        </li>
+                      </ul>
+
+                      <p class="card-text">
+                        У видавництві «Віват» вийшла книжка блогера, сценариста,
+                        письменника Павла Паштета Белянського
+                      </p>
+
+                      <a href="#" class="btn card-btn">Більше...</a>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="scrollbar-item">
+                  <div class="blog-card">
+                    <figure
+                      class="card-banner img-holder"
+                      style="--width: 600; --height: 400"
+                    >
+                      <img
+                        src="./assets/images/blog-3.jpg"
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        alt="International activities of the book"
+                        class="img-cover"
+                      />
+                    </figure>
+
+                    <div class="card-content">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">
+                          Українські книжки представили на найбільшій книжковій
+                          виставці в Канаді
+                        </a>
+                      </h3>
+
+                      <ul class="card-meta-list">
+                        <li class="meta-item">
+                          <time class="meta-link" datetime="2022-03-04">
+                            30 March, 2023
+                          </time>
+                        </li>
+
+                        <li class="meta-item">
+                          <a href="#" class="meta-link">21 коментар</a>
+                        </li>
+                      </ul>
+
+                      <p class="card-text">
+                        Українські книжки вже втретє представили на найбільшій
+                        книжковій виставці в Канаді Salon du livre de Montréal
+                        2023.
+                      </p>
+
+                      <a href="#" class="btn card-btn">Більше...</a>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </article>
+      </main>
+
+      <footer
+        class="footer has-bg-image"
+        style="
+          background-image: url(&quot;./assets/images/section-bg.jpg&quot;);
+        "
+      >
+        <div class="footer-top section">
+          <div class="container grid-list">
+            <div class="footer-brand">
+              <a href="#" class="logo">
+                <img
+                  src="./assets/images/logo.svg"
+                  width="138"
+                  height="28"
+                  alt="booken home"
+                />
+              </a>
+
+              <p class="footer-text">
+                Наш клуб та магазин - Ваше вікно у книжковий світ української та
+                зарубіжної літератури. Приєднуйтесь до нашої читацької спільноти
+              </p>
+
+              <ul class="social-list">
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-twitter"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-youtube"></ion-icon>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-pinterest"></ion-icon>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <ul class="footer-list">
+              <li>
+                <p class="footer-list-title">Корпоративне</p>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Про нас</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Контакти</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">FAQ</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Поширювачі</a>
+              </li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>
+                <p class="footer-list-title">Інформація</p>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Магазин</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Приватне</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Повернення</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Розповсюдження</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Сервіси</a>
+              </li>
+            </ul>
+
+            <ul class="footer-list">
+              <li>
+                <p class="footer-list-title">Сервіси</p>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Написання</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Редагування</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Публікації</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="container">
+            <p class="copyright">
+              Copyright 2026 | Made With Love by JamesWilde.
+            </p>
+
+            <img
+              src="./assets/images/payment-method.png"
+              width="311"
+              height="30"
+              loading="lazy"
+              alt="Payment method"
+              class="w-100"
+            />
+          </div>
+        </div>
+      </footer>
+
+      <a
+        href="#top"
+        class="back-top-btn"
+        aria-label="back to top"
+        data-back-top-btn
+      >
+        <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+      </a>
+    </body>
+
+    <script src="./assets/js/script.js" defer></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
